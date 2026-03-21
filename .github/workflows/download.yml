@@ -1,4 +1,4 @@
-name: Tahoe Beta 1 Recovery Image
+name: Sequoai Recovery Image
 
 on:
   workflow_dispatch:
@@ -19,10 +19,10 @@ jobs:
 
       - name: Generate macOS Installer
         run: |
-          sudo hdiutil create -o /tmp/Tahoe -size 20000m -volname 'Tahoe' -layout SPUD -fs HFS+J
-          sudo hdiutil attach /tmp/Tahoe.dmg -noverify -mountpoint /Volumes/Tahoe
+          sudo hdiutil create -o /tmp/Sequoai -size 20000m -volname 'Sequoai' -layout SPUD -fs HFS+J
+          sudo hdiutil attach /tmp/Sequoai.dmg -noverify -mountpoint /Volumes/Sequoai
           sleep 10
-          sudo /Applications/'Install macOS Beta'.app/Contents/Resources/createinstallmedia --volume /Volumes/Tahoe --nointeraction
+          sudo /Applications/'Install macOS Beta'.app/Contents/Resources/createinstallmedia --volume /Volumes/Sequoai --nointeraction
           cp -R '/Volumes/Install macOS Beta/BaseSystem' /tmp/BaseSystem
 
       - name: Upload com.apple.recovery.boot

@@ -1,21 +1,21 @@
-# A workflow file that generates macOS Tahoe recovery image
+# A workflow file that generates macOS Sequoai recovery image
 
 ### Full installer downloaded straight from Apple and then recover image is extracted
 
 ## 🚨Updates🚨
 
-I renamed `Generate macOS Tahoe Recovery Image` workflow to `Tahoe Beta 1 Recovery Image`, this will always generate the recovery image for the first beta of Tahoe.
+I renamed `Generate macOS Sequoai Recovery Image` workflow to `Sequoai  1 Recovery Image`, this will always generate the recovery image for the first beta of Sequoai.
 
-But if you are looking for the latest beta recovery image run `Tahoe Beta (latest) Recovery Image`
+But if you are looking for the latest beta recovery image run `Sequoai  (latest) Recovery Image`
 
 # Why you may need this ?
 
-Without the recovery image, you need to be on macOS to install Tahoe. Since there's no stable release yet, no official recovery images are available either.
-This repo will fetch the full beta installer and zip what you need to have in order to install Tahoe from recovery.
+Without the recovery image, you need to be on macOS to install Sequoai. Since there's no stable release yet, no official recovery images are available either.
+This repo will fetch the full beta installer and zip what you need to have in order to install Sequoai from recovery.
 
 # How to use this ?
 
-Fork this repo and run `Generate macOS Tahoe Recovery Image` worflow.
+Fork this repo and run `Generate macOS Sequoai Recovery Image` worflow.
 
 Once done you will have com.apple.recovery.boot.zip artifact
 
